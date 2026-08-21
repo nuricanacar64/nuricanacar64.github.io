@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nurican Acar — Mechanical & Automation Engineer</title>
+<title>Nurican Acar — Mechanical Design Engineer</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
 
@@ -274,21 +274,22 @@
 
 <section class="hero">
   <div class="hero-grid"></div>
-  <div class="hero-eyebrow">MECHANICAL &amp; AUTOMATION ENGINEER</div>
+  <div class="hero-eyebrow">MECHANICAL DESIGN ENGINEER</div>
   <h1 class="hero-name">Nurican<br><span>Acar</span></h1>
   <p class="hero-desc">
-    I design, build, and commission systems that run on the plant floor — computer vision
-    pipelines wired into live PLCs, photorealistic digital twins fed by real process data,
-    and machines that replace manual industrial work. Tufts ME '25, currently automating
-    cement operations at Çimsa Americas.
+    I design mechanical systems and take them from concept to hardware that survives
+    the real world — CAD and FEA through prototyping, testing, and manufacturing release.
+    Tufts ME '25. I like problems where the mechanism has to be small, has to package
+    around electronics, and has to work every single time.
   </p>
   <div class="hero-tags">
-    <span class="tag">COMPUTER VISION</span>
-    <span class="tag">PLC / SCADA</span>
-    <span class="tag">ROBOTICS</span>
-    <span class="tag">PYTHON</span>
-    <span class="tag">DIGITAL TWINS</span>
-    <span class="tag">INDUSTRIAL AUTOMATION</span>
+    <span class="tag">SOLIDWORKS</span>
+    <span class="tag">FEA</span>
+    <span class="tag">GD&amp;T</span>
+    <span class="tag">MECHANISM DESIGN</span>
+    <span class="tag">RAPID PROTOTYPING</span>
+    <span class="tag">DFM / DFA</span>
+    <span class="tag">VALIDATION TESTING</span>
   </div>
   <div class="hero-cta">
     <a class="btn-primary" href="#projects">View Work</a>
@@ -298,20 +299,20 @@
 
 <div class="stats-bar">
   <div class="stat">
+    <div class="stat-num">200k+</div>
+    <div class="stat-label">Annual units affected by sheet metal tooling I designed at Tofa&#351;</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">5.4&times;</div>
+    <div class="stat-label">Safety factor gained by switching a load-bearing hub from ABS to aluminum &mdash; FEA predicted it, physical testing confirmed it</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">6</div>
+    <div class="stat-label">Iterative robot builds on one evolving chassis &mdash; mechanism design under changing requirements</div>
+  </div>
+  <div class="stat">
     <div class="stat-num">1</div>
-    <div class="stat-label">Autonomous loading system commissioned &amp; running in production</div>
-  </div>
-  <div class="stat">
-    <div class="stat-num">22+</div>
-    <div class="stat-label">Live OPC UA process tags streaming into digital twin platform</div>
-  </div>
-  <div class="stat">
-    <div class="stat-num">3</div>
-    <div class="stat-label">Domains integrated end-to-end: vision, software, PLC controls</div>
-  </div>
-  <div class="stat">
-    <div class="stat-num">2</div>
-    <div class="stat-label">Cement plants running systems I designed and commissioned</div>
+    <div class="stat-label">Autonomous machine designed, built, and commissioned into live production</div>
   </div>
 </div>
 
@@ -322,10 +323,10 @@
   <div class="projects-grid">
 
     <!-- FEATURED -->
-    <div class="project-card featured">
+    <div class="project-card featured" style="order:6">
       <div class="featured-layout">
         <div>
-          <div class="project-index">01 / FEATURED — IN PRODUCTION</div>
+          <div class="project-index">06 / SHIPPED — RUNNING IN PRODUCTION</div>
           <h3 class="project-title">Autonomous Spout Loading System</h3>
           <div class="project-subtitle">CEMENT BULK LOADING — VISION-GUIDED PLC AUTOMATION</div>
           <p class="project-desc">
@@ -403,8 +404,8 @@
     </div>
 
     <!-- Digital Twin -->
-    <div class="project-card featured">
-      <div class="project-index">02 / PLATFORM</div>
+    <div class="project-card featured" style="order:7">
+      <div class="project-index">07 / PLATFORM</div>
       <h3 class="project-title">Plant Digital Twin Platform</h3>
       <div class="project-subtitle">CESIUMJS — PHOTOREALISTIC 3D + LIVE OPERATIONS DATA</div>
       <div class="featured-layout" style="margin-bottom: 0;">
@@ -447,8 +448,8 @@
     </div>
 
     <!-- Robotics -->
-    <div class="project-card">
-      <div class="project-index">03</div>
+    <div class="project-card" style="order:4">
+      <div class="project-index">04</div>
       <h3 class="project-title">Robotics Systems — Tufts ME</h3>
       <div class="project-subtitle">6-STAGE ROBOT BUILD SERIES + AUTOMATED PRODUCTION LINE</div>
       <p class="project-desc">
@@ -463,9 +464,11 @@
       </p>
       <div class="detail-label">What It Demonstrates</div>
       <ul class="detail-list">
-        <li>Same chassis evolved across 6 builds — iterative mechanical design</li>
+        <li>Same chassis evolved across 6 builds — mechanism design under changing requirements</li>
+        <li>Compliant gripper design: geometry tuned by build-and-test, not by analysis alone</li>
+        <li>Mechanical components packaged around electronics and actuators in a fixed envelope</li>
+        <li>3D printing and laser cutting for proof-of-concept parts, iterated across cycles</li>
         <li>Sensor fusion progression: IR → camera → object recognition</li>
-        <li>Remote operation through cloud API integration</li>
       </ul>
       <div class="media-frame" style="margin-top:24px;">
         <iframe src="https://www.youtube.com/embed/Zzaql5WtNJY" title="Automated pancake production line demo"
@@ -476,16 +479,18 @@
       </div>
       <div class="project-stack">
         <span class="stack-item">MECHANISM DESIGN</span>
+        <span class="stack-item">3D PRINTING</span>
+        <span class="stack-item">LASER CUTTING</span>
+        <span class="stack-item">RAPID PROTOTYPING</span>
         <span class="stack-item">COMPUTER VISION</span>
         <span class="stack-item">EMBEDDED</span>
         <span class="stack-item">PYTHON</span>
-        <span class="stack-item">IR / CAMERA SENSORS</span>
       </div>
     </div>
 
     <!-- Solar -->
-    <div class="project-card">
-      <div class="project-index">04</div>
+    <div class="project-card featured" style="order:1">
+      <div class="project-index">01 / FEATURED — MECHANICAL DESIGN</div>
       <h3 class="project-title">Solar Panel Cleaning Automation</h3>
       <div class="project-subtitle">SENIOR DESIGN — SCAS · MOTOR HUB &amp; PHYSICAL DESIGN LEAD</div>
       <p class="project-desc">
@@ -494,15 +499,31 @@
         that autonomously traverses and cleans panel arrays.
       </p>
       <p class="project-desc">
-        I led the <strong>motor hub and physical design</strong>: drivetrain layout, motor sizing
-        and selection against traverse loads, and the structural design that let the unit
-        survive outdoor field deployment.
+        I owned the <strong>drive subsystem</strong>: the motor hub, the wheel-to-motor connector,
+        and the threaded-rod coupling — modeled in SolidWorks and released as a drawing package
+        with GD&amp;T, tolerance callouts, and material specifications.
+      </p>
+      <p class="project-desc">
+        The part I'm proudest of is the material decision. I derived the shaft load from motor
+        torque (3&nbsp;N&middot;m over an 8&nbsp;mm lever arm &rarr; 375&nbsp;N), worked out the
+        contact pressure across the D-shaft flat (9.72&nbsp;MPa), and applied it as a
+        <strong>non-uniform pressure distribution</strong> in SolidWorks Simulation rather than a
+        uniform load, because the shaft rotates. I also corrected the ABS material model for
+        infill — 10% of bulk elastic modulus, halved density — instead of simulating solid plastic.
+        ABS came back at a 1.75 safety factor against aluminum's 9.43. We printed it anyway to see.
+        <strong>The ABS hub stripped after five test cycles, exactly as the model predicted</strong>,
+        and we released the design in machined aluminum.
       </p>
       <div class="detail-label">My Scope</div>
       <ul class="detail-list">
-        <li>Motor selection: torque/speed sizing for inclined traversal</li>
-        <li>Hub and drivetrain mechanical design in CAD</li>
-        <li>Structural design for outdoor field conditions</li>
+        <li>SolidWorks part &amp; assembly modeling of the full drive subsystem</li>
+        <li>Technical drawing package: GD&amp;T (ASME Y14.5), tolerance callouts, material specs</li>
+        <li>FEA with corrected material models and non-uniform contact pressure loading</li>
+        <li>Simulation-driven material selection, validated against physical failure data</li>
+        <li>Weighted decision matrix across competing concepts (air-blower vs. rail-guided brush)</li>
+        <li>Competitive benchmarking against three commercial systems</li>
+        <li>Production plan: prototype wood/ABS &rarr; CNC-machined and extruded aluminum</li>
+        <li>Structured validation testing — traversal speed and cleaning effectiveness</li>
       </ul>
       <div class="media-frame" style="margin-top:24px;">
         <iframe src="https://www.youtube.com/embed/WwOigkUwx-c" title="Solar panel cleaning device demo"
@@ -513,34 +534,71 @@
       </div>
       <div class="project-stack">
         <span class="stack-item">SOLIDWORKS</span>
+        <span class="stack-item">FEA / SIMULATION</span>
+        <span class="stack-item">GD&amp;T</span>
         <span class="stack-item">MECHANISM DESIGN</span>
         <span class="stack-item">MOTOR SIZING</span>
         <span class="stack-item">DFM</span>
+        <span class="stack-item">3D PRINTING</span>
+        <span class="stack-item">LASER CUTTING</span>
       </div>
     </div>
 
     <!-- Kinetic -->
-    <div class="project-card">
-      <div class="project-index">05</div>
-      <h3 class="project-title">Kinetic Energy Harvesting in Joints</h3>
-      <div class="project-subtitle">TUFTS ME — BIOMECHANICAL ENERGY RECOVERY STUDY</div>
+    <div class="project-card" style="order:3">
+      <div class="project-index">03 / VALIDATION TESTING &amp; INSTRUMENTATION</div>
+      <h3 class="project-title">Joint Impact &amp; Energy Absorption Study</h3>
+      <div class="project-subtitle">TUFTS ME70 — BODY-WORN SENSOR INSTRUMENTATION &amp; TEST DESIGN</div>
       <p class="project-desc">
-        Investigated recovering electrical power from human joint motion during landing
-        impact. Analyzed biomechanical load profiles at the knee and ankle, modeled
-        recoverable energy across gait and landing events, and evaluated piezoelectric
-        vs. electromagnetic transducer configurations for wearable harvesting.
+        A controlled study of how joint stiffness changes the way the body absorbs landing
+        impact. We instrumented a subject with three accelerometers at the hip, knee, and
+        ankle, dropped from 70&nbsp;cm onto an instrumented scale, and compared three landing
+        conditions &mdash; stiff, slightly bent, and fully bent &mdash; across acceleration,
+        derived mechanical power, and landing sound.
       </p>
+      <p class="project-desc">
+        I built the data acquisition. A Raspberry Pi only exposes two I2C buses, so I added a
+        third by rewriting the device tree overlay to repurpose GPIO25, which let all three
+        LSM6DS accelerometers stream simultaneously. The Python logger ran a 1&nbsp;kHz capture
+        loop writing to CSV, and I verified sensor calibration against gravity before every run.
+        Analysis was done in MATLAB (acceleration and power per joint) and LabVIEW (audio).
+      </p>
+      <p class="project-desc">
+        The acceleration and power results were clean and consistent: bending the legs lowered
+        peak acceleration and spread energy absorption over a longer window, and the sequence
+        of power peaks showed energy taken up by the ankle first, then the knee, then the hip.
+        <strong>The acoustic result did not hold up.</strong> Mean amplitudes across the three
+        conditions differed by less than 0.08 with standard deviations near 0.26 &mdash; the
+        conditions overlap, and we ran no significance testing to claim otherwise. Our trial
+        count was too low and &ldquo;bent&rdquo; was never given an operational definition.
+        That critique is the most useful thing I took from the project, and it's why I now
+        treat sample size and a defined measurement protocol as part of designing a test
+        rather than something to sort out afterward.
+      </p>
+      <div class="detail-label">What I Built &amp; Learned</div>
+      <ul class="detail-list">
+        <li>Three-channel I2C accelerometer array on a Pi &mdash; device tree overlay to add a third bus</li>
+        <li>1&nbsp;kHz Python data acquisition with CSV logging and pre-run gravity calibration</li>
+        <li>Multi-instrument test setup: accelerometers, load scale, 240&nbsp;fps video, microphone</li>
+        <li>MATLAB post-processing &mdash; acceleration and derived power per joint over time</li>
+        <li>Controlled comparison across three defined conditions, three trials each</li>
+        <li>Honest limitation analysis: underpowered sample, no operational definition of the variable</li>
+      </ul>
       <div class="project-stack">
-        <span class="stack-item">BIOMECHANICS</span>
-        <span class="stack-item">ENERGY MODELING</span>
+        <span class="stack-item">SENSOR INTEGRATION</span>
+        <span class="stack-item">LSM6DS / I2C</span>
+        <span class="stack-item">RASPBERRY PI</span>
+        <span class="stack-item">PYTHON DAQ</span>
         <span class="stack-item">MATLAB</span>
-        <span class="stack-item">TRANSDUCER DESIGN</span>
+        <span class="stack-item">LABVIEW</span>
+        <span class="stack-item">TEST DESIGN</span>
+        <span class="stack-item">BIOMECHANICS</span>
       </div>
     </div>
 
     <!-- Truck Scale -->
-    <div class="project-card">
-      <div class="project-index">06 / SYSTEM DESIGN</div>
+    <div class="project-card" style="order:5">
+      <div class="project-index">05 / SYSTEM DESIGN</div>
       <h3 class="project-title">Automated Truck Scale &amp; Vehicle ID System</h3>
       <div class="project-subtitle">CAMERA OCR + DD700 SCALE + CONTROLLOGIX TRAFFIC SEQUENCING</div>
       <p class="project-desc">
@@ -576,6 +634,36 @@
         <span class="stack-item">POE CAMERAS</span>
       </div>
     </div>
+    <!-- Teardown / surfacing study -->
+    <div class="project-card" style="order:2">
+      <div class="project-index">02 / CAD STUDY — IN PROGRESS</div>
+      <h3 class="project-title">Wearable Teardown &amp; CAD Reconstruction</h3>
+      <div class="project-subtitle">SURFACING &amp; PACKAGING STUDY — ONSHAPE</div>
+      <p class="project-desc">
+        A self-directed study in surfacing and small-form-factor packaging. I disassembled a
+        consumer wearable, measured it with calipers, and rebuilt the housing and strap in CAD
+        to understand how the enclosure wraps a sensor stack, a battery, and charging contacts
+        inside a compound-curved shell that still has to sit comfortably on a wrist.
+      </p>
+      <p class="project-desc">
+        The goal was the modeling technique, not the product: building clean profile sketches
+        first, then lofted and boundary surfaces, checking continuity across transitions, and
+        knitting to a solid with usable wall thickness.
+      </p>
+      <div class="detail-label">Focus Areas</div>
+      <ul class="detail-list">
+        <li>Boundary and lofted surfacing across compound curvature</li>
+        <li>Continuity checking and blend quality at surface transitions</li>
+        <li>Packaging an electronics stack inside a constrained organic volume</li>
+        <li>Wall thickness and draft considered for injection molding</li>
+      </ul>
+      <div class="project-stack">
+        <span class="stack-item">ONSHAPE</span>
+        <span class="stack-item">SURFACING</span>
+        <span class="stack-item">REVERSE ENGINEERING</span>
+        <span class="stack-item">DFM</span>
+      </div>
+    </div>
 
   </div>
 </section>
@@ -584,7 +672,7 @@
   <div class="section-eyebrow">CAPABILITIES</div>
   <h2 class="section-title">Technical Skills</h2>
   <div class="skills-grid">
-    <div class="skill-block">
+    <div class="skill-block" style="order:2">
       <div class="skill-block-title">Automation &amp; Controls</div>
       <ul class="skill-list">
         <li>Allen-Bradley CompactLogix / Studio 5000</li>
@@ -595,7 +683,7 @@
         <li>Field commissioning &amp; live debugging</li>
       </ul>
     </div>
-    <div class="skill-block">
+    <div class="skill-block" style="order:3">
       <div class="skill-block-title">Vision &amp; Software</div>
       <ul class="skill-list">
         <li>YOLO — training, deployment, tuning</li>
@@ -606,15 +694,19 @@
         <li>JavaScript / REST APIs</li>
       </ul>
     </div>
-    <div class="skill-block">
-      <div class="skill-block-title">Mechanical &amp; Design</div>
+    <div class="skill-block" style="order:1">
+      <div class="skill-block-title">Mechanical Design</div>
       <ul class="skill-list">
-        <li>Mechanism design &amp; tolerancing</li>
-        <li>SolidWorks / parametric CAD</li>
-        <li>Motor sizing &amp; drivetrain design</li>
-        <li>DFM / DFA</li>
-        <li>Prototyping &amp; fabrication</li>
-        <li>Sensor selection &amp; integration</li>
+        <li>SolidWorks (CSWA) &amp; Onshape — parts, assemblies, drawings</li>
+        <li>GD&amp;T (ASME Y14.5) &amp; tolerance stack-up analysis</li>
+        <li>FEA / SolidWorks Simulation</li>
+        <li>Surfacing &amp; compound-curve modeling</li>
+        <li>Sheet metal design &amp; high-volume manufacturing constraints</li>
+        <li>DFM / DFA and design-for-assembly review</li>
+        <li>3D printing, laser cutting, CNC (familiar)</li>
+        <li>Test plan development, validation testing, failure analysis</li>
+        <li>Mechanism design, motor sizing &amp; drivetrain layout</li>
+        <li>Geomagic Design X — 3D scan to CAD</li>
       </ul>
     </div>
   </div>
@@ -632,11 +724,44 @@
       <div class="exp-body">
         <div class="exp-role">Operational Technologies &amp; Energy Specialist</div>
         <p class="exp-desc">
-          Own automation projects end-to-end at cement plants: the autonomous spout loading
-          system (vision + PLC), the digital twin platform (safety, maintenance, live process),
-          SCADA/OPC UA tag configuration for production monitoring, and field troubleshooting
-          of industrial communication systems. Work spans mechanical, controls, and software
-          on systems running in production today.
+          Own projects end-to-end: mechanical design and hardware integration, controls, and
+          software. Took an autonomous spout loading system from concept prototype through
+          validation testing to live deployment in a high-dust, high-vibration environment —
+          developing and executing test plans, logging performance data, analyzing failure
+          modes, and iterating the design against measured results. Also built a digital twin
+          platform and troubleshot industrial communication systems in the field.
+        </p>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div class="exp-meta">
+        <div class="exp-period">JUL — AUG 2024</div>
+        <div class="exp-company">Mitalon Engineering &amp; Manufacturing</div>
+      </div>
+      <div class="exp-body">
+        <div class="exp-role">Mechanical Engineering Intern</div>
+        <p class="exp-desc">
+          Reverse-engineered an industrial component from 3D scan data into a manufacturable
+          design — SolidWorks models plus a full drawing package with GD&amp;T, tolerance
+          callouts, and material specifications. Selected and validated materials against
+          thermal and mechanical requirements, and worked with senior engineers to apply DFM
+          feedback so parts fit and functioned within required tolerances.
+        </p>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div class="exp-meta">
+        <div class="exp-period">JUN — JUL 2023</div>
+        <div class="exp-company">Tofa&#351; Automobile · Bursa, Türkiye</div>
+      </div>
+      <div class="exp-body">
+        <div class="exp-role">R&amp;D Intern</div>
+        <p class="exp-desc">
+          Designed sheet metal mold components for body panels produced at volumes exceeding
+          200,000 units annually — my first exposure to designing inside the constraints of
+          high-volume stamping, where tooling and process capability decide what geometry is
+          actually possible. Benchmarked assemblies across competitor vehicles and presented
+          a data-driven analysis of design and manufacturing improvements to senior engineers.
         </p>
       </div>
     </div>
@@ -686,7 +811,7 @@
 
 <footer>
   <div class="footer-copy">© 2026 NURICAN ACAR</div>
-  <div class="footer-copy">MECHANICAL &amp; AUTOMATION ENGINEER</div>
+  <div class="footer-copy">MECHANICAL DESIGN ENGINEER</div>
 </footer>
 
 </body>
